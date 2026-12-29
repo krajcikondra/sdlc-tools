@@ -1,0 +1,11 @@
+{
+  "name": "krajcik-sdlc-tools",
+  "version": "0.1.0",
+  "private": true,
+  "description": "logs-tool and db-tool: safe access to a project's logs and database for AI agents (no runtime dependencies).",
+  "type": "module",
+  "bin": { "logs-tool": "bin/logs-tool", "db-tool": "bin/db-tool" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "license": "MIT"
+}

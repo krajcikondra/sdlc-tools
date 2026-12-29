@@ -1,0 +1,10 @@
+{
+  "name": "tools",
+  "version": "0.1.0",
+  "description": "logs-tool and db-tool for AI agents: one safe interface to a project's logs (files, Sentry, own commands) and database (MariaDB/MySQL, read-only by default), configured per project in .sdlc/tools.json.",
+  "author": { "name": "Ondřej Krajčík", "url": "https://github.com/krajcikondra" },
+  "homepage": "https://github.com/krajcikondra/sdlc-tools",
+  "repository": "https://github.com/krajcikondra/sdlc-tools",
+  "license": "MIT",
+  "keywords": ["logs", "sentry", "database", "mariadb", "mysql", "debugging", "agents"]
+}

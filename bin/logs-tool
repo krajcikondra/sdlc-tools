@@ -1,0 +1,6 @@
+#!/usr/bin/env node
+// logs-tool launcher: the plugin puts bin/ on PATH, so agents run it as a bare command.
+import("../lib/logs/cli.mjs").then(async ({ main }) => {
+  const { runMain } = await import("../lib/common.mjs");
+  await runMain(main, process.argv.slice(2));
+});
